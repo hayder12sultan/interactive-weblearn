@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn web development from scratch with interactive lessons, visual guides, and hands-on examples. Master HTML, CSS, and JavaScript the modern way.">
+    <title>WebCraft — Learn Web Development the Modern Way</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">WebCraft</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#concepts">Concepts</a></li>
+                <li><a href="#playground">Playground</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+                    <div class="toggle-track">
+                        <div class="toggle-thumb">
+                            <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                            <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        </div>
+                    </div>
+                </button>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <header class="hero" id="hero">
+        <div class="hero-bg-effects">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Start Your Journey Today
+            </div>
+            <h1 class="hero-title">
+                Learn to Build the <br>
+                <span class="gradient-text">Modern Web</span>
+            </h1>
+            <p class="hero-subtitle">
+                Master HTML, CSS &amp; JavaScript through interactive lessons, 
+                visual guides, and real code examples. No prior experience needed.
+            </p>
+            <div class="hero-actions">
+                <a href="#roadmap" class="btn btn-primary" id="hero-start-btn">
+                    <span>Start Learning</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#playground" class="btn btn-secondary" id="hero-playground-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <span>Try the Playground</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">3</span>
+                    <span class="stat-label">Core Languages</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="12">12</span>
+                    <span class="stat-label">Guided Lessons</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="100">∞</span>
+                    <span class="stat-label">Possibilities</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="code-window-header">
+                    <div class="window-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="window-title">index.html</span>
+                </div>
+                <pre class="code-content"><code id="typing-code"></code></pre>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ROADMAP SECTION ===== -->
+    <section class="section roadmap-section" id="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Learning Path</span>
+                <h2 class="section-title">Your Web Dev <span class="gradient-text">Roadmap</span></h2>
+                <p class="section-desc">Follow this step-by-step path from absolute beginner to confident web developer.</p>
+            </div>
+
+            <div class="roadmap-timeline">
+                <!-- Step 1: HTML -->
+                <div class="roadmap-step" data-step="1">
+                    <div class="step-connector">
+                        <div class="step-number">1</div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step-card glass-card">
+                        <div class="step-icon" style="--accent: #f97316;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l1.5 15L12 21l6.5-2L20 4H4z"/><path d="M8 8h8l-.5 5H9.5L9 8z"/><path d="M9.5 14h5l-.25 2.5L12 17.5l-2.25-1L9.5 14z"/></svg>
+                        </div>
+                        <h3 class="step-title">HTML — The Structure</h3>
+                        <p class="step-desc">Learn how every website starts. HTML is the skeleton — it defines headings, paragraphs, images, links, and the overall structure of any web page.</p>
+                        <div class="step-topics">
+                            <span class="topic-tag">Elements &amp; Tags</span>
+                            <span class="topic-tag">Attributes</span>
+                            <span class="topic-tag">Semantic HTML</span>
+                            <span class="topic-tag">Forms</span>
+                            <span class="topic-tag">Accessibility</span>
+                        </div>
+                        <div class="step-code-snippet">
+                            <code>&lt;h1&gt;Hello, World!&lt;/h1&gt;</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: CSS -->
+                <div class="roadmap-step" data-step="2">
+                    <div class="step-connector">
+                        <div class="step-number">2</div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step-card glass-card">
+                        <div class="step-icon" style="--accent: #3b82f6;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l1.5 15L12 21l6.5-2L20 4H4z"/><path d="M7 7h10"/><path d="M8 11h8"/><path d="M9 15h6"/></svg>
+                        </div>
+                        <h3 class="step-title">CSS — The Style</h3>
+                        <p class="step-desc">Make things beautiful! CSS controls colors, fonts, spacing, layouts, and animations. It transforms plain HTML into visually stunning designs.</p>
+                        <div class="step-topics">
+                            <span class="topic-tag">Selectors</span>
+                            <span class="topic-tag">Flexbox</span>
+                            <span class="topic-tag">Grid</span>
+                            <span class="topic-tag">Animations</span>
+                            <span class="topic-tag">Responsive Design</span>
+                        </div>
+                        <div class="step-code-snippet">
+                            <code>color: #3b82f6;<br>font-size: 2rem;</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: JavaScript -->
+                <div class="roadmap-step" data-step="3">
+                    <div class="step-connector">
+                        <div class="step-number">3</div>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step-card glass-card">
+                        <div class="step-icon" style="--accent: #eab308;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 17V10"/><path d="M8 17c0-3 4-3 4-6"/><path d="M14 10h3c1 0 1.5 1 .5 2l-3 3h3.5"/></svg>
+                        </div>
+                        <h3 class="step-title">JavaScript — The Brain</h3>
+                        <p class="step-desc">Bring your pages to life! JavaScript adds interactivity — handle clicks, animate elements, fetch data, and build dynamic user experiences.</p>
+                        <div class="step-topics">
+                            <span class="topic-tag">Variables</span>
+                            <span class="topic-tag">Functions</span>
+                            <span class="topic-tag">DOM Manipulation</span>
+                            <span class="topic-tag">Events</span>
+                            <span class="topic-tag">APIs</span>
+                        </div>
+                        <div class="step-code-snippet">
+                            <code>document.querySelector('h1')<br>&nbsp;&nbsp;.textContent = '🚀';</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Beyond -->
+                <div class="roadmap-step" data-step="4">
+                    <div class="step-connector">
+                        <div class="step-number">4</div>
+                    </div>
+                    <div class="step-card glass-card step-card-final">
+                        <div class="step-icon" style="--accent: #a855f7;">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3 class="step-title">Beyond — Frameworks &amp; Tools</h3>
+                        <p class="step-desc">Once you master the fundamentals, explore React, Vue, Node.js, Git, and more. The web ecosystem is massive — and you're ready for it.</p>
+                        <div class="step-topics">
+                            <span class="topic-tag">React / Vue</span>
+                            <span class="topic-tag">Node.js</span>
+                            <span class="topic-tag">Git &amp; GitHub</span>
+                            <span class="topic-tag">Deployment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONCEPTS SECTION ===== -->
+    <section class="section concepts-section" id="concepts">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Core Concepts</span>
+                <h2 class="section-title">Essential <span class="gradient-text">Building Blocks</span></h2>
+                <p class="section-desc">Understand the fundamental concepts that power every website on the internet.</p>
+            </div>
+
+            <div class="concepts-grid">
+                <!-- Concept 1 -->
+                <div class="concept-card glass-card" id="concept-dom">
+                    <div class="concept-visual">
+                        <div class="dom-tree">
+                            <div class="dom-node root">html</div>
+                            <div class="dom-branch">
+                                <div class="dom-node">head</div>
+                                <div class="dom-node">body</div>
+                            </div>
+                            <div class="dom-branch sub">
+                                <div class="dom-node leaf">h1</div>
+                                <div class="dom-node leaf">p</div>
+                                <div class="dom-node leaf">img</div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="concept-title">The DOM Tree</h3>
+                    <p class="concept-desc">Every webpage is a tree of nested elements. The browser reads your HTML and builds a Document Object Model — a live representation you can manipulate with JavaScript.</p>
+                </div>
+
+                <!-- Concept 2 -->
+                <div class="concept-card glass-card" id="concept-box-model">
+                    <div class="concept-visual">
+                        <div class="box-model-demo">
+                            <div class="box-layer margin-layer">
+                                <span class="box-label">margin</span>
+                                <div class="box-layer border-layer">
+                                    <span class="box-label">border</span>
+                                    <div class="box-layer padding-layer">
+                                        <span class="box-label">padding</span>
+                                        <div class="box-layer content-layer">
+                                            <span class="box-label">content</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="concept-title">The Box Model</h3>
+                    <p class="concept-desc">Every element on a webpage is a rectangular box. Understanding margin, border, padding, and content is the key to mastering CSS layouts.</p>
+                </div>
+
+                <!-- Concept 3 -->
+                <div class="concept-card glass-card" id="concept-responsive">
+                    <div class="concept-visual">
+                        <div class="responsive-demo">
+                            <div class="device desktop">
+                                <div class="device-screen">
+                                    <div class="mock-content">
+                                        <div class="mock-bar"></div>
+                                        <div class="mock-cols">
+                                            <div class="mock-block"></div>
+                                            <div class="mock-block"></div>
+                                            <div class="mock-block"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="device tablet">
+                                <div class="device-screen">
+                                    <div class="mock-content">
+                                        <div class="mock-bar"></div>
+                                        <div class="mock-cols two">
+                                            <div class="mock-block"></div>
+                                            <div class="mock-block"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="device phone">
+                                <div class="device-screen">
+                                    <div class="mock-content">
+                                        <div class="mock-bar"></div>
+                                        <div class="mock-cols one">
+                                            <div class="mock-block"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="concept-title">Responsive Design</h3>
+                    <p class="concept-desc">Modern websites adapt to any screen size. Using media queries, flexbox, and grid, you can create layouts that look perfect on phones, tablets, and desktops.</p>
+                </div>
+
+                <!-- Concept 4 -->
+                <div class="concept-card glass-card" id="concept-events">
+                    <div class="concept-visual">
+                        <div class="event-demo">
+                            <button class="event-btn" id="event-demo-btn">
+                                Click Me!
+                            </button>
+                            <div class="event-ripple-container" id="event-ripple"></div>
+                            <p class="event-counter">Clicks: <span id="click-count">0</span></p>
+                        </div>
+                    </div>
+                    <h3 class="concept-title">Event Handling</h3>
+                    <p class="concept-desc">JavaScript listens for user actions — clicks, scrolls, key presses — and responds instantly. Events are how you make web pages truly interactive.</p>
+                </div>
+
+                <!-- Concept 5 -->
+                <div class="concept-card glass-card" id="concept-flexbox">
+                    <div class="concept-visual">
+                        <div class="flexbox-demo">
+                            <div class="flex-container" id="flex-demo-container">
+                                <div class="flex-item" style="--i:1">1</div>
+                                <div class="flex-item" style="--i:2">2</div>
+                                <div class="flex-item" style="--i:3">3</div>
+                            </div>
+                            <div class="flex-controls">
+                                <button class="flex-ctrl-btn active" data-justify="center" id="flex-center-btn">Center</button>
+                                <button class="flex-ctrl-btn" data-justify="space-between" id="flex-between-btn">Between</button>
+                                <button class="flex-ctrl-btn" data-justify="flex-end" id="flex-end-btn">End</button>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="concept-title">Flexbox Layout</h3>
+                    <p class="concept-desc">Flexbox makes layout effortless. Align, distribute, and reorder elements with simple CSS properties — no more float hacks or complicated positioning.</p>
+                </div>
+
+                <!-- Concept 6 -->
+                <div class="concept-card glass-card" id="concept-semantics">
+                    <div class="concept-visual">
+                        <div class="semantics-demo">
+                            <div class="semantic-block header-block">&lt;header&gt;</div>
+                            <div class="semantic-row">
+                                <div class="semantic-block nav-block">&lt;nav&gt;</div>
+                                <div class="semantic-block main-block">&lt;main&gt;</div>
+                                <div class="semantic-block aside-block">&lt;aside&gt;</div>
+                            </div>
+                            <div class="semantic-block footer-block">&lt;footer&gt;</div>
+                        </div>
+                    </div>
+                    <h3 class="concept-title">Semantic HTML</h3>
+                    <p class="concept-desc">Use meaningful tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, and <code>&lt;main&gt;</code> instead of generic <code>&lt;div&gt;</code>s. Semantic HTML improves accessibility and SEO.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PLAYGROUND SECTION ===== -->
+    <section class="section playground-section" id="playground">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Interactive</span>
+                <h2 class="section-title">Live Code <span class="gradient-text">Playground</span></h2>
+                <p class="section-desc">Edit real HTML, CSS, and JavaScript — see the results instantly. The best way to learn is by doing!</p>
+            </div>
+
+            <div class="playground-container glass-card">
+                <div class="playground-tabs">
+                    <button class="tab-btn active" data-tab="html" id="tab-html">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l1.5 15L12 21l6.5-2L20 4H4z"/></svg>
+                        HTML
+                    </button>
+                    <button class="tab-btn" data-tab="css" id="tab-css">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l1.5 15L12 21l6.5-2L20 4H4z"/></svg>
+                        CSS
+                    </button>
+                    <button class="tab-btn" data-tab="js" id="tab-js">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/></svg>
+                        JS
+                    </button>
+                    <button class="run-btn" id="run-btn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                        Run
+                    </button>
+                </div>
+                <div class="playground-editors">
+                    <div class="editor-pane active" id="editor-html">
+                        <textarea class="code-editor" id="code-html" spellcheck="false" aria-label="HTML code editor">&lt;div class="card"&gt;
+  &lt;h2&gt;🎉 My First Card&lt;/h2&gt;
+  &lt;p&gt;Edit this code and hit Run!&lt;/p&gt;
+  &lt;button onclick="celebrate()"&gt;
+    Click Me
+  &lt;/button&gt;
+&lt;/div&gt;</textarea>
+                    </div>
+                    <div class="editor-pane" id="editor-css">
+                        <textarea class="code-editor" id="code-css" spellcheck="false" aria-label="CSS code editor">.card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 20px 60px rgba(102, 126, 234, 0.4);
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+.card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+.card button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.5rem;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.card button:hover {
+  background: white;
+  color: #764ba2;
+}</textarea>
+                    </div>
+                    <div class="editor-pane" id="editor-js">
+                        <textarea class="code-editor" id="code-js" spellcheck="false" aria-label="JavaScript code editor">function celebrate() {
+  const card = document.querySelector('.card');
+  card.style.transform = 'rotate(360deg)';
+  card.querySelector('h2').textContent = '🚀 You did it!';
+  
+  setTimeout(() => {
+    card.style.transform = 'rotate(0deg)';
+  }, 1000);
+}</textarea>
+                    </div>
+                </div>
+                <div class="playground-preview">
+                    <div class="preview-header">
+                        <span class="preview-label">Preview</span>
+                        <div class="preview-url-bar">
+                            <span class="url-lock">🔒</span>
+                            <span>localhost:3000/preview</span>
+                        </div>
+                    </div>
+                    <iframe class="preview-frame" id="preview-frame" title="Code preview" sandbox="allow-scripts"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CHEAT SHEET SECTION ===== -->
+    <section class="section cheatsheet-section" id="cheatsheet">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Quick Reference</span>
+                <h2 class="section-title">Essential <span class="gradient-text">Cheat Sheet</span></h2>
+                <p class="section-desc">Keep these handy! The most important HTML tags, CSS properties, and JS methods you'll use every day.</p>
+            </div>
+
+            <div class="cheatsheet-grid">
+                <!-- HTML Cheatsheet -->
+                <div class="cheat-card glass-card" id="cheat-html">
+                    <div class="cheat-header" style="--accent: #f97316;">
+                        <h3>HTML Essentials</h3>
+                    </div>
+                    <div class="cheat-items">
+                        <div class="cheat-item">
+                            <code>&lt;h1&gt; – &lt;h6&gt;</code>
+                            <span>Headings (h1 = largest)</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>&lt;p&gt;</code>
+                            <span>Paragraph text</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>&lt;a href="..."&gt;</code>
+                            <span>Hyperlink to another page</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>&lt;img src="..." alt="..."&gt;</code>
+                            <span>Display an image</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>&lt;div&gt; / &lt;span&gt;</code>
+                            <span>Generic containers</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>&lt;ul&gt; &lt;li&gt;</code>
+                            <span>Unordered list items</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>&lt;form&gt; &lt;input&gt;</code>
+                            <span>User input forms</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>&lt;button&gt;</code>
+                            <span>Clickable button</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CSS Cheatsheet -->
+                <div class="cheat-card glass-card" id="cheat-css">
+                    <div class="cheat-header" style="--accent: #3b82f6;">
+                        <h3>CSS Essentials</h3>
+                    </div>
+                    <div class="cheat-items">
+                        <div class="cheat-item">
+                            <code>color / background</code>
+                            <span>Text &amp; background colors</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>font-size / font-weight</code>
+                            <span>Text size &amp; boldness</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>margin / padding</code>
+                            <span>Outer &amp; inner spacing</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>display: flex</code>
+                            <span>Flexible box layout</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>display: grid</code>
+                            <span>Two-dimensional layout</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>border-radius</code>
+                            <span>Rounded corners</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>transition / animation</code>
+                            <span>Smooth state changes</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>@media (max-width:...)</code>
+                            <span>Responsive breakpoints</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JS Cheatsheet -->
+                <div class="cheat-card glass-card" id="cheat-js">
+                    <div class="cheat-header" style="--accent: #eab308;">
+                        <h3>JavaScript Essentials</h3>
+                    </div>
+                    <div class="cheat-items">
+                        <div class="cheat-item">
+                            <code>let / const</code>
+                            <span>Declare variables</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>document.querySelector()</code>
+                            <span>Select an element</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>.addEventListener()</code>
+                            <span>Listen for events</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>.textContent</code>
+                            <span>Get or set text</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>.classList.add()</code>
+                            <span>Add a CSS class</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>fetch(url)</code>
+                            <span>Make HTTP requests</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>console.log()</code>
+                            <span>Debug &amp; inspect values</span>
+                        </div>
+                        <div class="cheat-item">
+                            <code>() =&gt; {}</code>
+                            <span>Arrow function syntax</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RESOURCES SECTION ===== -->
+    <section class="section resources-section" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Go Further</span>
+                <h2 class="section-title">Curated <span class="gradient-text">Resources</span></h2>
+                <p class="section-desc">The best free resources handpicked to accelerate your learning journey.</p>
+            </div>
+
+            <div class="resources-grid">
+                <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener noreferrer" class="resource-card glass-card" id="resource-mdn">
+                    <div class="resource-icon" style="--accent: #3b82f6;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+                    </div>
+                    <h3 class="resource-title">MDN Web Docs</h3>
+                    <p class="resource-desc">The gold standard for web documentation. Comprehensive guides and references for HTML, CSS, and JavaScript.</p>
+                    <span class="resource-link">Visit MDN →</span>
+                </a>
+
+                <a href="https://www.freecodecamp.org" target="_blank" rel="noopener noreferrer" class="resource-card glass-card" id="resource-fcc">
+                    <div class="resource-icon" style="--accent: #22c55e;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    </div>
+                    <h3 class="resource-title">freeCodeCamp</h3>
+                    <p class="resource-desc">Free interactive coding curriculum with certifications. Thousands of hours of lessons and projects to build your portfolio.</p>
+                    <span class="resource-link">Start Coding →</span>
+                </a>
+
+                <a href="https://css-tricks.com" target="_blank" rel="noopener noreferrer" class="resource-card glass-card" id="resource-css-tricks">
+                    <div class="resource-icon" style="--accent: #a855f7;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 8l-4 4 4 4M17 8l4 4-4 4M14 4l-4 16"/></svg>
+                    </div>
+                    <h3 class="resource-title">CSS-Tricks</h3>
+                    <p class="resource-desc">Deep dives into CSS techniques with practical examples. The ultimate guide for Flexbox, Grid, and modern CSS patterns.</p>
+                    <span class="resource-link">Explore →</span>
+                </a>
+
+                <a href="https://javascript.info" target="_blank" rel="noopener noreferrer" class="resource-card glass-card" id="resource-js-info">
+                    <div class="resource-icon" style="--accent: #eab308;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3 class="resource-title">JavaScript.info</h3>
+                    <p class="resource-desc">A modern tutorial covering everything from basics to advanced topics. Clear explanations with runnable code examples.</p>
+                    <span class="resource-link">Learn JS →</span>
+                </a>
+
+                <a href="https://flexboxfroggy.com" target="_blank" rel="noopener noreferrer" class="resource-card glass-card" id="resource-flexbox">
+                    <div class="resource-icon" style="--accent: #06b6d4;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="resource-title">Flexbox Froggy</h3>
+                    <p class="resource-desc">Learn CSS Flexbox by playing a fun game! Guide frogs to their lilypads using flexbox properties in 24 interactive levels.</p>
+                    <span class="resource-link">Play Now →</span>
+                </a>
+
+                <a href="https://cssgridgarden.com" target="_blank" rel="noopener noreferrer" class="resource-card glass-card" id="resource-grid">
+                    <div class="resource-icon" style="--accent: #f43f5e;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                    </div>
+                    <h3 class="resource-title">Grid Garden</h3>
+                    <p class="resource-desc">Master CSS Grid through a gardening game. Water your garden by writing CSS Grid code in 28 progressively challenging levels.</p>
+                    <span class="resource-link">Play Now →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">&lt;/&gt;</span>
+                        <span class="logo-text">WebCraft</span>
+                    </a>
+                    <p class="footer-tagline">Empowering the next generation of web developers.</p>
+                </div>
+                <div class="footer-bottom">
+                    <p>Built with ❤️ to help you learn. Start coding today!</p>
+                    <p class="footer-copy">&copy; 2026 WebCraft. Happy coding! 🚀</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
